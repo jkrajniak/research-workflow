@@ -44,8 +44,9 @@ uvx research-skills-tools==0.1.1 check work/main.tex > work/audit_before.txt
 Read the whole source once (not just the lint output). Compile the original
 and keep its warnings as the baseline; stub figures if the image files are
 missing (`\PassOptionsToPackage{draft}{graphicx}` before `\input{main.tex}`).
-Install a minimal TeX set if none is present (`texlive-latex-base`,
-`-latex-extra`, `-publishers`, `-fonts-recommended`).
+If no TeX installation is present, stop and ask the user to install a minimal
+set (`texlive-latex-base`, `-latex-extra`, `-publishers`,
+`-fonts-recommended`). Do not install it yourself.
 
 ### 2. Triage every note and finding
 
