@@ -32,9 +32,9 @@ as the "marked-up manuscript". Keep that one too (`latexdiff old.tex new.tex`).
 which latexdiff && (which latexmk || which pdflatex || which tectonic)
 ```
 
-If a piece is missing, install the smallest option and say so: on macOS
-`brew install tectonic latexdiff` (about 20 MB, fetches TeX packages on first
-use). `tectonic` is enough for both the manuscript and the views.
+If a piece is missing, stop and tell the user what to install. Do not install
+it yourself. On macOS the smallest option is `brew install tectonic latexdiff`
+(about 20 MB, fetches TeX packages on first use). `tectonic` is enough for both the manuscript and the views.
 
 ### 2. Recover the submitted source
 
