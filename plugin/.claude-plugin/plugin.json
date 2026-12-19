@@ -19,5 +19,8 @@
     "./skills/research-revision-diff",
     "./skills/research-peer-review"
   ],
-  "homepage": "https://github.com/jkrajniak/research-workflow"
+  "homepage": "https://github.com/jkrajniak/research-workflow",
+  "repository": "https://github.com/jkrajniak/research-workflow",
+  "documentationUrl": "https://github.com/jkrajniak/research-workflow/blob/main/plugin/README.md",
+  "supportUrl": "https://github.com/jkrajniak/research-workflow/issues"
 }
