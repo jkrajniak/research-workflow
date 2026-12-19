@@ -77,7 +77,7 @@ structure is what makes the brief legible, not the typesetting.
 ### 2. Lay out the one-sheet PDF
 
 Write the starting skeleton with
-`uvx research-skills-tools==0.1.0 template action-brief` (a plain
+`uvx research-skills-tools==0.1.1 template action-brief` (a plain
 single-file `pdflatex` article: `tcolorbox` for the masthead and callout
 boxes, `tikz` for a stage-flow diagram and per-stage cards, a
 colour-blind-safe accent palette, small badges for go/stop/blocking

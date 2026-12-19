@@ -70,7 +70,7 @@ No scripts are copied into the workspace. Run the check from the research repo:
 
 ```bash
 cd <proj>-research
-uvx research-skills-tools==0.1.0 verify ..
+uvx research-skills-tools==0.1.1 verify ..
 ```
 
 It hashes every artifact pinned in EVIDENCE_BASE.md and exits non-zero on a
@@ -86,7 +86,7 @@ Copy `../../templates/experiment_note.md` and `../../templates/decision_record.m
 from this plugin into `<proj>-research/templates/`, and add the brief skeleton:
 
 ```bash
-uvx research-skills-tools==0.1.0 template action-brief -o <proj>-research/templates/action_brief.tex
+uvx research-skills-tools==0.1.1 template action-brief -o <proj>-research/templates/action_brief.tex
 ```
 
 ### 6. Init git repos (not artifacts/)

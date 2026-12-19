@@ -61,7 +61,7 @@ Run from the directory that holds `main.tex`, the `.bib`, and the figures
 (work on a scratch copy of the paper, not the repository):
 
 ```bash
-uvx research-skills-tools==0.1.0 diff old.tex main.tex --aux main.aux --out changes
+uvx research-skills-tools==0.1.1 diff old.tex main.tex --aux main.aux --out changes
 ```
 
 Writes `changes_blue.tex/.pdf` and `changes_excerpts.tex/.pdf`. `--context N`

@@ -55,7 +55,7 @@ The paper checks, numbers registry, revision diff, evidence check and starter fi
 before running it.
 
 ```bash
-uvx research-skills-tools==0.1.0 --help
+uvx research-skills-tools==0.1.1 --help
 ```
 
 `diff` also needs `latexdiff` and a TeX engine.
