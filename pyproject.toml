@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "research-skills-tools"
-version = "0.1.0"
+version = "0.1.1"
 description = "Command-line tools for reproducible research: paper consistency checks, numbers registry, revision diffs, and evidence integrity."
 readme = "PYPI.md"
 requires-python = ">=3.9"

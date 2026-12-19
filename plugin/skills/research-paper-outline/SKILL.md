@@ -47,7 +47,7 @@ say in `note` which one the text uses and why.
 Generate the macros and include them in the preamble:
 
 ```bash
-uvx research-skills-tools==0.1.0 numbers numbers.json numbers.tex
+uvx research-skills-tools==0.1.1 numbers numbers.json numbers.tex
 ```
 
 ```latex

@@ -49,7 +49,7 @@ def test_marketplace_source():
     market = json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text())
     assert [p["source"] for p in market["plugins"]] == ["./plugin"]
     manifest = json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text())
-    assert manifest["version"] == market["metadata"]["version"] == "1.3.0"
+    assert manifest["version"] == market["metadata"]["version"] == "1.3.1"
     assert all((PLUGIN / s / "SKILL.md").is_file() for s in manifest["skills"])
 
 

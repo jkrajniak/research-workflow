@@ -38,7 +38,7 @@ a half-edited state. Detection is `research-paper-audit`; planning is
 
 ```bash
 mkdir -p work && cp main.tex bibliography.bib work/ && cp main.tex work/main.orig.tex
-uvx research-skills-tools==0.1.0 check work/main.tex > work/audit_before.txt
+uvx research-skills-tools==0.1.1 check work/main.tex > work/audit_before.txt
 ```
 
 Read the whole source once (not just the lint output). Compile the original
@@ -66,7 +66,7 @@ rewritten from the headline claims (`research-paper-outline`'s ledger).
 ### 3. Write the patch script
 
 In the working directory, run
-`uvx research-skills-tools==0.1.0 template revision-patch` and fill in
+`uvx research-skills-tools==0.1.1 template revision-patch` and fill in
 EDITS with `sub()` and `block()` calls. Run it on the working copy.
 
 - Match on the **smallest unique snippet**; for lines carrying long notes use
@@ -77,7 +77,7 @@ EDITS with `sub()` and `block()` calls. Run it on the working copy.
 
 ### 4. Rebuild generated files and compile
 
-If the paper uses a numbers registry, rebuild it (`uvx research-skills-tools==0.1.0 numbers numbers.json numbers.tex`),
+If the paper uses a numbers registry, rebuild it (`uvx research-skills-tools==0.1.1 numbers numbers.json numbers.tex`),
 then compile: `pdflatex`, `bibtex`, `pdflatex` twice. Required result: no
 undefined references or citations, no `[?]` in the PDF text
 (`pdftotext main.pdf - | grep -c '\?\?'`), and no new errors against the
@@ -86,7 +86,7 @@ baseline.
 ### 5. Re-audit and measure
 
 ```bash
-uvx research-skills-tools==0.1.0 check main.tex \
+uvx research-skills-tools==0.1.1 check main.tex \
     --numbers numbers.json --glossary glossary.json --claims claims.md
 ```
 

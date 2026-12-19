@@ -72,8 +72,8 @@ It is standard library only, and usable on its own with [`uv`](https://docs.astr
 | `template` | Writes the action-brief LaTeX skeleton or the revision patch script |
 
 ```bash
-uvx research-skills-tools==0.1.0 numbers paper/numbers.json paper/numbers.tex
-uvx research-skills-tools==0.1.0 check paper/main.tex \
+uvx research-skills-tools==0.1.1 numbers paper/numbers.json paper/numbers.tex
+uvx research-skills-tools==0.1.1 check paper/main.tex \
     --numbers paper/numbers.json --glossary paper/glossary.json --claims paper/claims.md
 ```
 

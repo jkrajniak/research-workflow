@@ -21,7 +21,7 @@ numbers get in; this skill is the global re-check no patch triggers.
 ### 1. Run the mechanical lint
 
 ```bash
-uvx research-skills-tools==0.1.0 check main.tex \
+uvx research-skills-tools==0.1.1 check main.tex \
     --numbers numbers.json --glossary glossary.json --claims claims.md
 ```
 
