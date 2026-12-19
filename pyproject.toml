@@ -12,7 +12,7 @@ license = "MIT"
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/jkrajniak/research-skills"
+Repository = "https://github.com/jkrajniak/research-workflow"
 
 [project.scripts]
 research-skills-tools = "research_skills_tools.cli:main"
