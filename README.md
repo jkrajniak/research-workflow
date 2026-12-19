@@ -46,14 +46,14 @@ None of these are specific to one field. They came out of computational-physics 
 As a Claude Code plugin:
 
 ```
-/plugin install research-workflow --marketplace jkrajniak/research-skills
+/plugin install research-workflow --marketplace jkrajniak/research-workflow
 ```
 
 Or copy a single skill into a project's `.claude/skills/` (or `~/.claude/skills/`):
 
 ```bash
-git clone https://github.com/jkrajniak/research-skills
-cp -r research-skills/plugin/skills/research-experiment-log ~/.claude/skills/
+git clone https://github.com/jkrajniak/research-workflow
+cp -r research-workflow/plugin/skills/research-experiment-log ~/.claude/skills/
 ```
 
 Skills that use templates expect `plugin/templates/` two levels up, so install the plugin for those.

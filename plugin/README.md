@@ -44,7 +44,7 @@ None of these are specific to one field. They came out of computational-physics 
 ## Install
 
 ```
-/plugin install research-workflow --marketplace jkrajniak/research-skills
+/plugin install research-workflow --marketplace jkrajniak/research-workflow
 ```
 
 ## Tooling
