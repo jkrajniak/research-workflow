@@ -1,14 +1,15 @@
 # research-workflow
 
-Eleven [Claude Code](https://claude.com/claude-code) skills for running a computational research project reproducibly: the workspace layout, logging, and evidence-tracking habits that make a six-month-old result explainable again, and the paper-writing habits that keep the manuscript consistent with that evidence (one home per fact, one source per number).
+Twelve [Claude Code](https://claude.com/claude-code) skills for running a computational research project reproducibly: the workspace layout, logging, and evidence-tracking habits that make a six-month-old result explainable again, and the paper-writing habits that keep the manuscript consistent with that evidence (one home per fact, one source per number).
 
 ## Starting a new project
 
 Write the brief before you write anything else:
 
 1. **[`research-action-brief`](skills/research-action-brief)**: a one-page circulable brief: the question, the experiment, a staged plan, exactly what you need from collaborators. Get a "go" before investing further.
-2. **[`research-project-init`](skills/research-project-init)**: once the brief has buy-in, bootstrap the code / paper / private-notebook / artifacts workspace split.
-3. Then, as the project runs: `research-experiment-log`, `research-decision-record`, and `research-artifact-archive` keep every run, choice, and result traceable; `rigorous-debugging-discipline` covers the hard-to-localize-bug case.
+2. **[`research-project-proposal`](skills/research-project-proposal)**: once the idea has buy-in, turn it into a visually rich, plain-language full proposal (`.md` + compiled PDF) with verified Stage 0 benchmarks, graphics/schematics, and fail-fast short-circuit breakers before heavy compute.
+3. **[`research-project-init`](skills/research-project-init)**: bootstrap the code / paper / private-notebook / artifacts workspace split.
+4. Then, as the project runs: `research-experiment-log`, `research-decision-record`, and `research-artifact-archive` keep every run, choice, and result traceable; `rigorous-debugging-discipline` covers the hard-to-localize-bug case.
 
 ## Writing the paper
 
@@ -28,6 +29,7 @@ Repetition and numbers that disagree between text and tables come from retyping 
 | Skill | Use when |
 |---|---|
 | [`research-action-brief`](skills/research-action-brief) | Starting a new project, or an existing longer proposal needs a one-page version a collaborator will actually read |
+| [`research-project-proposal`](skills/research-project-proposal) | Turning an approved brief or idea into a full, visually rich, plain-language proposal with verified benchmarks and fail-fast circuit breakers |
 | [`research-project-init`](skills/research-project-init) | The brief has buy-in. Bootstraps the code / paper / private-notebook / artifacts split |
 | [`research-experiment-log`](skills/research-experiment-log) | Before or after a non-trivial run. Records the exact command, commit, and outputs |
 | [`research-decision-record`](skills/research-decision-record) | A parameter, baseline, or methodology choice a reviewer might later question |
