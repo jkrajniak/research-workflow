@@ -38,8 +38,8 @@ specific decision or specific inputs from a specific reader, fast.
 - **It comes first, not last.** For a new project, the brief is written
   before the long proposal, before the workspace, before any code — it is
   the cheapest way to find out whether the idea survives contact with a
-  collaborator's first question. Only write the long document once the
-  brief has gotten a "go."
+  collaborator's first question. Only write the long document (see
+  `research-project-proposal`) once the brief has gotten a "go."
 - **When a long document does exist, the brief is its twin, not a
   summary.** The brief and the long document should say the same thing; the
   brief just omits statistical detail, full prior-art discussion, and
