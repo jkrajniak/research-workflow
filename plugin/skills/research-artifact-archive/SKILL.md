@@ -72,7 +72,7 @@ section last, and add new pins to the table above it.
 
 ```bash
 cd <proj>-research
-uvx research-skills-tools==0.1.1 verify ..
+uvx research-skills-tools==0.2.0 verify ..
 ```
 
 ## Archive naming convention
