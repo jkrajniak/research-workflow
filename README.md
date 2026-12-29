@@ -51,7 +51,20 @@ As a Claude Code plugin:
 /plugin install research-workflow --marketplace jkrajniak/research-workflow
 ```
 
-Or copy a single skill into a project's `.claude/skills/` (or `~/.claude/skills/`):
+As a [Google Antigravity](https://antigravity.google) (`agy`) plugin (`agy` automatically converts the Claude Code manifest in `plugin/`):
+
+```bash
+git clone https://github.com/jkrajniak/research-workflow
+agy plugin install research-workflow/plugin
+```
+
+If you already have it installed in Claude Code (`~/.claude/plugins/`), you can import it directly instead:
+
+```bash
+agy plugin import claude
+```
+
+Or copy a single skill into a project's `.claude/skills/` (or `~/.claude/skills/`, or `.agents/skills/` for Antigravity):
 
 ```bash
 git clone https://github.com/jkrajniak/research-workflow
