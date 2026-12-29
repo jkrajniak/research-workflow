@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="research-workflow: from a one-page brief to a paper whose numbers trace back to a run">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="104" font-size="64" font-weight="800" fill="#f8fafc" letter-spacing="-1">research-workflow</text>
+    <text x="600" y="150" font-size="23" fill="#cbd5e1">Every number in the paper traces back to the run that produced it.</text>
+    <path d="M150 248H1050" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#0b1220" stroke="url(#accent)" stroke-width="4">
+      <circle cx="150" cy="248" r="17"/>
+      <circle cx="375" cy="248" r="17"/>
+      <circle cx="600" cy="248" r="17"/>
+      <circle cx="825" cy="248" r="17"/>
+      <circle cx="1050" cy="248" r="17"/>
+    </g>
+    <g fill="#f8fafc">
+      <circle cx="150" cy="248" r="6"/>
+      <circle cx="375" cy="248" r="6"/>
+      <circle cx="600" cy="248" r="6"/>
+      <circle cx="825" cy="248" r="6"/>
+      <circle cx="1050" cy="248" r="6"/>
+    </g>
+    <g font-size="21" font-weight="700" fill="#f8fafc">
+      <text x="150" y="298">Brief</text>
+      <text x="375" y="298">Plan</text>
+      <text x="600" y="298">Run</text>
+      <text x="825" y="298">Write</text>
+      <text x="1050" y="298">Review</text>
+    </g>
+    <g font-size="15" fill="#94a3b8">
+      <text x="150" y="322">one page, get a go</text>
+      <text x="375" y="322">fail-fast proposal</text>
+      <text x="600" y="322">log, decide, archive</text>
+      <text x="825" y="322">claim ledger, audit</text>
+      <text x="1050" y="322">diff, referee, verify</text>
+    </g>
+  </g>
+</svg>
