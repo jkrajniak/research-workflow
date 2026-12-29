@@ -1,6 +1,6 @@
 # research-workflow
 
-Twelve [Claude Code](https://claude.com/claude-code) skills for running a computational research project reproducibly: the workspace layout, logging, and evidence-tracking habits that make a six-month-old result explainable again, and the paper-writing habits that keep the manuscript consistent with that evidence (one home per fact, one source per number).
+Thirteen [Claude Code](https://claude.com/claude-code) skills for running a computational research project reproducibly: the workspace layout, logging, and evidence-tracking habits that make a six-month-old result explainable again, and the paper-writing habits that keep the manuscript consistent with that evidence (one home per fact, one source per number).
 
 ## Starting a new project
 
@@ -24,6 +24,10 @@ Repetition and numbers that disagree between text and tables come from retyping 
 
 **[`research-peer-review`](skills/research-peer-review)**: referee a manuscript from what it and its released material show: recompute the tables, test the claims, inspect the data and the novelty statements, then write the report for the authors and a plain-text note for the editor. It does not rerun the study.
 
+## Checking a claim
+
+**[`research-second-opinion`](skills/research-second-opinion)**: a fresh Claude session, given only the claim and copies of the evidence files, says whether they support it. One extra model call; needs the `claude` CLI.
+
 ## What's in here
 
 | Skill | Use when |
@@ -40,6 +44,7 @@ Repetition and numbers that disagree between text and tables come from retyping 
 | [`research-manuscript-revision`](skills/research-manuscript-revision) | A draft full of `% XX:` notes or audit findings needs a careful cleanup pass with a change log |
 | [`research-revision-diff`](skills/research-revision-diff) | A revision is ready for co-authors or a resubmission and they should see every change without wading through a strike-through diff |
 | [`research-peer-review`](skills/research-peer-review) | You are asked to referee a manuscript and need comments to the authors and a note to the editor |
+| [`research-second-opinion`](skills/research-second-opinion) | A claim that matters needs a check by a reader that has not seen how you reached it |
 
 None of these are specific to one field. They came out of computational-physics and ML/OR work, but the underlying problem (a claim that can't be traced back to the run that produced it, or a project that never got off the ground because nobody would read the proposal) shows up anywhere code produces numbers that end up in a paper.
 
@@ -72,7 +77,7 @@ The paper checks, numbers registry, revision diff, evidence check and starter fi
 before running it.
 
 ```bash
-uvx research-skills-tools==0.1.1 --help
+uvx research-skills-tools==0.2.0 --help
 ```
 
 `diff` also needs `latexdiff` and a TeX engine.

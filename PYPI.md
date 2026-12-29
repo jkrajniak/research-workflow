@@ -16,6 +16,7 @@ uvx research-skills-tools --help
 | `numbers` | Builds a `.tex` file of macros from a JSON registry of reported numbers |
 | `diff` | Writes a revision view with additions in blue and deletions removed (needs `latexdiff`) |
 | `verify` | Checks that the artifacts pinned in `EVIDENCE_BASE.md` still match their recorded SHA-256 |
+| `second-opinion` | Asks a fresh Claude session whether evidence files support a claim (needs the `claude` CLI; sends the files to Anthropic) |
 | `template` | Writes a starter file: a LaTeX action brief or a revision patch script |
 
 Run `research-skills-tools <command> --help` for options.

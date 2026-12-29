@@ -1,12 +1,13 @@
 """Entry point: dispatch to one subcommand."""
 import sys
 
-from . import check, diff, numbers, template, verify
+from . import check, diff, numbers, second_opinion, template, verify
 
 COMMANDS = {
     "check": check.main,
     "diff": diff.main,
     "numbers": numbers.main,
+    "second-opinion": second_opinion.main,
     "template": template.main,
     "verify": verify.main,
 }

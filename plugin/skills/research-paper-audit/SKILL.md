@@ -21,7 +21,7 @@ numbers get in; this skill is the global re-check no patch triggers.
 ### 1. Run the mechanical lint
 
 ```bash
-uvx research-skills-tools==0.1.1 check main.tex \
+uvx research-skills-tools==0.2.0 check main.tex \
     --numbers numbers.json --glossary glossary.json --claims claims.md
 ```
 
@@ -68,6 +68,8 @@ Read the PDF or source with these questions, and record each finding as
      system reaches 5950 K);
    - claims whose evidence is not in the paper (a parity check described in
      Methods with no result in Results).
+   For a claim the paper rests on, `research-second-opinion` gets a verdict
+   from a reader that has not seen your reasoning.
 6. **Same-time-point labelling.** Counts or percentages for the same
    quantity at different stages (after placement vs. after relaxation) must
    say which stage.
